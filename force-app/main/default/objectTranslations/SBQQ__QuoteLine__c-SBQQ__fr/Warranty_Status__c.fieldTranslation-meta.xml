@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Warranty Status --></label>
+    <name>Warranty_Status__c</name>
+    <picklistValues>
+        <masterLabel>Out of warranty</masterLabel>
+        <translation><!-- Out of warranty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>in warranty</masterLabel>
+        <translation><!-- in warranty --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

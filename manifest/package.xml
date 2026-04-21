@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+  <types>
+    <members>*</members>
+    <name>ApexClass</name>
+</types>
+<types>
+    <members>*</members>
+    <name>ApexTrigger</name>
+</types>
+<types>
+    <members>*</members>
+    <name>LightningComponentBundle</name>
+</types>
+<types>
+    <members>*</members>
+    <name>AuraDefinitionBundle</name>
+</types>
+<types>
+    <members>*</members>
+    <name>Flow</name>
+</types>
+<types>
+    <members>*</members>
+    <name>FlowDefinition</name>
+</types>
+<types>
+    <members>CANDYS_APP</members>
+    <name>CustomApplication</name>
+</types>
+<types>
+    <members>*</members>
+    <name>CustomField</name>
+</types>
+<types>
+    <members>*</members>
+    <name>ValidationRule</name>
+</types>
+<types>
+    <members>*</members>
+    <name>Layout</name>
+</types>
+<types>
+    <members>*</members>
+    <name>RecordType</name>
+</types>
+<types>
+    <members>*</members>
+    <name>PermissionSet</name>
+</types>
+<types>
+    <members>*</members>
+    <name>Profile</name>
+</types>
+<types>
+    <members>*</members>
+    <name>CustomApplication</name>
+</types>
+<types>
+    <members>*</members>
+    <name>CustomTab</name>
+</types>
+<types>
+    <members>Account</members>
+    <members>Candy_obj__c</members>
+    <name>CustomObject</name>
+</types>
+    <version>66.0</version>
+</Package>
